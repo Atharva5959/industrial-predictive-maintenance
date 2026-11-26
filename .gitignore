@@ -1,0 +1,32 @@
+# Python environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large raw dataset
+data/raw/
+data/vibration_data.csv
+
+# Old models
+models/anomaly_model.pkl
+models/model_v1.pkl
+models/model_v2.pkl
+models/model_v3.pkl
+
+# Logs and backups
+logs/
+backup/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store

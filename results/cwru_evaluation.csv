@@ -1,0 +1,2 @@
+accuracy,precision,recall,f1_score,balanced_accuracy,training_time_seconds,inference_time_seconds,test_windows
+0.9785714285714285,0.973568281938326,1.0,0.9866071428571429,0.9491525423728814,0.3763110637664795,0.03484702110290527,1120
